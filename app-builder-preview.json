@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Point Board",
+      "hasCanvas": false,
+      "bodyTextLen": 29,
+      "bodyTextHash": "15474beef414e1c6dfb178a73b101b380005264b38db345937f6c0701f8d5d9e",
+      "bodyTextPrefix": "Point Board Opening the book.",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Point Board",
+      "hasCanvas": false,
+      "bodyTextLen": 29,
+      "bodyTextHash": "15474beef414e1c6dfb178a73b101b380005264b38db345937f6c0701f8d5d9e",
+      "bodyTextPrefix": "Point Board Opening the book.",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
